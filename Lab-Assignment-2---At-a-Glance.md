@@ -32,7 +32,7 @@ The Screenshot of the [Login-page](https://github.com/BhavyaTeja/ASE_Lab2/blob/m
 
 ## 3. **Register**
 
-The user can register with the Username, Email Id & Password. The User after registering can be able to log in and view the User_Page. 
+The user can register with the _**Username, Email Id & Password**_. The User after registering can be able to log in and view the User_Page. 
 
 The Wireframe for the Register Page:
 
