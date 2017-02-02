@@ -56,7 +56,7 @@ The Screenshot of the [User Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/ma
 
 ## 5. **Weather**
 
-The Weather page displays the current location's weather by Google weather API. The weather at the current location is displayed by clicking on the button below the navigation bar. 
+The Weather page displays the current location's weather by _**Google weather API**_. The weather at the current location is displayed by clicking on the button below the navigation bar. 
 
 The Wireframe of the Weather Page:
 
