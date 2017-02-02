@@ -90,7 +90,7 @@ The Wireframe for the Get Location Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/7-Google_Maps.png)
 
-The Screenshot of the [Get Location](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Google_Maps.html) Page:
+The Screenshot of the [Get Location Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Google_Maps.html):
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/8-Google_Maps.PNG)
 
