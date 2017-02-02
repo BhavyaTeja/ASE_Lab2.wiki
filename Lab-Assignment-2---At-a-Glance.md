@@ -14,7 +14,7 @@ The Wireframe for the Home page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/1-Homepage.png)
 
-The Screenshot for the Home page:
+The Screenshot for the [Home page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Home.html):
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/1-Home.PNG)
 
@@ -26,7 +26,7 @@ The Wireframe for the Login page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/2-Login_Page.png)
 
-The Screenshot of the Login-page:
+The Screenshot of the [Login-page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Login_Page.html):
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/2-Login_Page.PNG)
 
@@ -38,7 +38,7 @@ The Wireframe for the Register Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/3-Register.png)
 
-The Screenshot of the Register Page: 
+The Screenshot of the [Register Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Register.html): 
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/3-Register.PNG)
 
@@ -50,7 +50,7 @@ The Wireframe of the User Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/4-User_Page.png)
 
-The Screenshot of the User Page:
+The Screenshot of the [User Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/User_Page.html):
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/4-User_Page.PNG)
 
@@ -62,7 +62,7 @@ The Wireframe of the Weather Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/5-Weather.png)
 
-The Screenshot of the Weather Page:
+The Screenshot of the [Weather Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Weather.html):
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/5-Weather.PNG)
 
@@ -74,7 +74,7 @@ The Wireframe of the Get Directions Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/6-Google_Directions.png)
 
-The Screenshot of the Autocomplete feature in the Get Directions Page: 
+The Screenshot of the Autocomplete feature in the [Get Directions Page](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Google_Directions.html): 
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/6-AutoComplete.PNG)
 
@@ -90,7 +90,7 @@ The Wireframe for the Get Location Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/wireframes/7-Google_Maps.png)
 
-The Screenshot of the Get Location Page:
+The Screenshot of the [Get Location](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Source/Google_Maps.html) Page:
 
 ![](https://github.com/BhavyaTeja/ASE_Lab2/blob/master/Documentation/screenshots/8-Google_Maps.PNG)
 
